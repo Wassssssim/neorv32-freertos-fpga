@@ -1,0 +1,15 @@
+# Extrait des parametres cles du Makefile neorv32-freertos
+# (fichier complet fourni par le depot neorv32-freertos, non reproduit ici)
+
+RISCV_PREFIX   ?= riscv32-unknown-elf-
+MARCH          = rv32imc_zicsr_zifencei
+MABI           = ilp32
+EFFORT         = -Os
+
+__neorv32_rom_size = 16k
+__neorv32_rom_base = 0x00000000
+__neorv32_ram_size = 8k
+__neorv32_ram_base = 0x80000000
+
+FREERTOS_HOME  = ../FreeRTOS-Kernel
+NEORV32_HOME   = ../neorv32
