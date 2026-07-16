@@ -1,14 +1,14 @@
-# FreeRTOS on an Open-Source RISC-V Processor (NEORV32) — FPGA Internship Project
+# FreeRTOS on an Open-Source RISC-V Processor (NEORV32) - FPGA Internship Project
 
 Internship project (BUT2 Electrical & Industrial Computer Engineering) carried out at the **CISIR Lab, Universiti Teknologi PETRONAS (Malaysia)**, May–July 2026.
 
-The goal was to synthesize the open-source **NEORV32** RISC-V processor on an **Altera DE2 FPGA board**, get **FreeRTOS** running on top of it, and build a keyboard-driven demo task to validate the full chain — from VHDL synthesis to a real-time kernel executing on the target.
+The goal was to synthesize the open-source **NEORV32** RISC-V processor on an **Altera DE2 FPGA board**, get **FreeRTOS** running on top of it, and build a keyboard-driven demo task to validate the full chain - from VHDL synthesis to a real-time kernel executing on the target.
 
 ![System architecture](docs/images/architecture.png)
 
 ## Context
 
-The internship's original assignment was the configuration of Mbed OS for an ARM Corstone-201 SoC on FPGA. That topic required prerequisites (TrustZone, SAU, secure memory regions) far beyond what a nine-week BUT2 internship allows, so — with my supervisor's agreement — it was rescoped toward validating the same kind of low-level software chain (boot, drivers, real-time primitives) on a simpler, fully open-source target: the NEORV32.
+The internship's original assignment was the configuration of Mbed OS for an ARM Corstone-201 SoC on FPGA. That topic required prerequisites (TrustZone, SAU, secure memory regions) far beyond what a nine-week BUT2 internship allows, so  with my supervisor's agreement it was rescoped toward validating the same kind of low-level software chain (boot, drivers, real-time primitives) on a simpler, fully open-source target: the NEORV32.
 
 ## What's in this repository
 
@@ -22,7 +22,7 @@ The internship's original assignment was the configuration of Mbed OS for an ARM
 
 | Component | Version |
 |---|---|
-| FPGA board | Altera DE2 — Cyclone II EP2C35F672C6 |
+| FPGA board | Altera DE2 - Cyclone II EP2C35F672C6 |
 | Synthesis tool | Quartus II 13.0sp1 Web Edition (last free version supporting Cyclone II) |
 | Processor core | [NEORV32](https://github.com/stnolting/neorv32) v1.13.1.6, RV32IMC |
 | RTOS | [FreeRTOS](https://github.com/FreeRTOS/FreeRTOS) via [neorv32-freertos](https://github.com/stnolting/neorv32-freertos) port |
@@ -51,7 +51,7 @@ It's a small but concrete way to show event-driven scheduling: the task does not
 
 ## Difficulties along the way
 
-A few real obstacles came up during the build — not exhaustive, but the main ones:
+A few real obstacles came up during the build not exhaustive, but the main ones:
 
 - **Network restrictions** at the lab required an offline install workflow (download externally, transfer via USB drive)
 - **Antivirus false positive**: Avira quarantined `msys2.exe` as a threat
@@ -82,4 +82,4 @@ The resulting `neorv32_exe.bin` is then loaded onto the board via the NEORV32 bo
 
 ## Supervision
 
-- Dr. Fawnizu Azmadi Hussin — CISIR Lab, Universiti Teknologi PETRONAS
+- Dr. Fawnizu Azmadi Hussin  -CISIR Lab, Universiti Teknologi PETRONAS
