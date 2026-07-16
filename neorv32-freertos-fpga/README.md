@@ -83,4 +83,3 @@ The resulting `neorv32_exe.bin` is then loaded onto the board via the NEORV32 bo
 ## Supervision
 
 - Dr. Fawnizu Azmadi Hussin — CISIR Lab, Universiti Teknologi PETRONAS
-- Dr. M Zuki Yusoff — co-supervisor
